@@ -2,49 +2,66 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Meow Cheatsheets</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <img src="images/cat-fish.jpg" alt="cat with fish bone" class="icon">
-    <h1>Meow Cheatsheets</h1>
-    <img src="images/cat-sleep.jpg" alt="sleeping cat" class="icon">
+    <a href="index.html" class="logo">
+      <img src="images/cat-fish.jpg" alt="cat">
+      Meow Cheatsheets
+    </a>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="vanilla.html">Vanilla</a>
+      <a href="part2.html">Part 2</a>
+      <a href="part3.html">Part 3</a>
+    </nav>
   </header>
-  <nav>
-    <a href="vanilla.html">Vanilla Meow</a>
-    <a href="part2.html">Part 2</a>
-    <a href="part3.html">Part 3</a>
-  </nav>
   <main>
-    <section class="hero">
-      <img src="images/cat-walk.jpg" alt="walking cat" class="float-left">
-      <h2>Bare Meow and beyond</h2>
-      <p>Hand-drawn style guides for Meow — the lightweight selection-first modal layer for Emacs.</p>
-      <img src="images/vanilla.jpg" alt="vanilla blossom" class="float-right">
-    </section>
-    <section class="cards">
+    <div class="hero">
+      <div>
+        <h1>Meow for Emacs</h1>
+        <p>Hand-drawn guides for the selection-first modal layer. Minimal interference, maximum flow.</p>
+      </div>
+      <img src="images/cat-happy.jpg" alt="happy cat">
+    </div>
+    <div class="cards">
       <a href="vanilla.html" class="card">
-        <img src="images/vanilla.jpg" alt="">
+        <img src="images/vanilla.jpg" alt="vanilla">
         <h3>Vanilla Meow</h3>
         <p>Bare framework. Only SPC is bound. You define the rest.</p>
       </a>
       <a href="part2.html" class="card">
-        <img src="images/mj.jpg" alt="">
+        <img src="images/mj.jpg" alt="moonwalk">
         <h3>Part 2</h3>
         <p>hjkl, Avy, and moonwalk. Selection-first with Emacs commands.</p>
       </a>
       <a href="part3.html" class="card">
-        <img src="images/coral-yarn.jpg" alt="">
+        <img src="images/coral-yarn.jpg" alt="yarn">
         <h3>Part 3</h3>
         <p>The rest of the QWERTY board. Extra power for selections.</p>
       </a>
+    </div>
+    <section>
+      <h2><img src="images/keyboard.jpg" alt=""> What is Meow?</h2>
+      <div class="two-col">
+        <div>
+          <p>Meow is a lightweight modal editing layer for Emacs. It keeps the original Emacs keybindings intact and adds a selection-first workflow.</p>
+          <p>Only <kbd>SPC</kbd> is bound by default in NORMAL mode. Everything else is yours to define. KEYPAD gives you unmodified access to any Emacs command.</p>
+        </div>
+        <img src="images/selection.jpg" alt="selection">
+      </div>
     </section>
   </main>
   <footer>
-    <img src="images/yarn.jpg" alt="yarn" class="icon">
+    <div class="icons">
+      <img src="images/cat-face.jpg" alt="">
+      <img src="images/yarn.jpg" alt="">
+      <img src="images/cat-sleep.jpg" alt="">
+    </div>
     <p>meow-edit/meow · 2026</p>
-    <img src="images/cat-face.jpg" alt="cat face" class="icon">
   </footer>
 </body>
 </html>
