@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Meow Part 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="images/beacon.jpg" alt="beacon" class="icon">
+    <h1>Meow Part 3</h1>
+    <img src="images/cat-fish.jpg" alt="cat" class="icon">
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="vanilla.html">Vanilla</a>
+    <a href="part2.html">Part 2</a>
+  </nav>
+  <main>
+    <section>
+      <img src="images/cat-walk.jpg" alt="cat" class="float-right">
+      <h2>Remaining keys — extra power</h2>
+      <p>The rest of the QWERTY board, composed with selections and KEYPAD.</p>
+    </section>
+
+    <section>
+      <h2>Remaining Keys</h2>
+      <table>
+        <tr><th>Key</th><th>Command</th><th>Note</th></tr>
+        <tr><td>b</td><td>meow-back-word</td><td>back by word</td></tr>
+        <tr><td>B</td><td>meow-back-symbol</td><td>back by symbol</td></tr>
+        <tr><td>e</td><td>meow-end-of-thing / next-word</td><td></td></tr>
+        <tr><td>E</td><td>meow-end-of-thing expand</td><td></td></tr>
+        <tr><td>n</td><td>meow-search</td><td>search forward</td></tr>
+        <tr><td>N</td><td>meow-visit</td><td>visit match</td></tr>
+        <tr><td>o</td><td>meow-block</td><td>select block</td></tr>
+        <tr><td>O</td><td>meow-to-block</td><td>expand to block</td></tr>
+        <tr><td>q</td><td>meow-quit / keyboard-quit</td><td></td></tr>
+        <tr><td>r</td><td>meow-replace</td><td>replace region</td></tr>
+        <tr><td>R</td><td>meow-replace</td><td>with kill</td></tr>
+        <tr><td>s</td><td>meow-search / meow-swap-grab</td><td></td></tr>
+        <tr><td>S</td><td>meow-sync-grab</td><td>sync other side</td></tr>
+        <tr><td>v</td><td>meow-visit</td><td>visit thing</td></tr>
+        <tr><td>V</td><td>meow-grab</td><td>grab thing</td></tr>
+        <tr><td>z</td><td>meow-pop-selection</td><td>pop selection</td></tr>
+        <tr><td>Z</td><td>meow-pop-to-mark</td><td>pop to mark</td></tr>
+        <tr><td>,</td><td>meow-inner-of-thing</td><td>inner content</td></tr>
+        <tr><td>.</td><td>meow-bounds-of-thing</td><td>outer bounds</td></tr>
+        <tr><td>[</td><td>meow-beginning-of-thing</td><td>go to beginning</td></tr>
+        <tr><td>]</td><td>meow-end-of-thing</td><td>go to end</td></tr>
+        <tr><td>/</td><td>meow-visit</td><td>visit by char</td></tr>
+        <tr><td>?</td><td>meow-search</td><td>search backward</td></tr>
+        <tr><td>-</td><td>negative-argument</td><td>flip direction/count</td></tr>
+        <tr><td>=</td><td>meow-grab</td><td>grab exact</td></tr>
+        <tr><td>\</td><td>meow-cancel-selection</td><td>clear selection</td></tr>
+        <tr><td>`</td><td>meow-pop-selection</td><td>pop & close</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>How They Compose</h2>
+      <div class="two-col">
+        <div>
+          <p>Most commands work on the current selection.</p>
+          <ul>
+            <li>Extend with motion → grow or move the selection.</li>
+            <li>Then act: replace, grab, visit, sync, pop…</li>
+            <li>Negative argument (-) flips direction or count.</li>
+          </ul>
+        </div>
+        <img src="images/beacon.jpg" alt="beacon">
+      </div>
+    </section>
+  </main>
+  <footer>
+    <img src="images/yarn.jpg" alt="" class="icon">
+    <p>meow-edit/meow + avy · 2026</p>
+    <img src="images/cat-face.jpg" alt="" class="icon">
+  </footer>
+</body>
+</html>
