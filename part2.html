@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Meow Part 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="images/mj.jpg" alt="moonwalk" class="icon">
+    <h1>Meow Part 2</h1>
+    <img src="images/cat-walk.jpg" alt="walking cat" class="icon">
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="vanilla.html">Vanilla</a>
+    <a href="part3.html">Part 3</a>
+  </nav>
+  <main>
+    <section>
+      <img src="images/cat-fish.jpg" alt="cat" class="float-right">
+      <h2>Modal layer + hjkl + Avy + moonwalk</h2>
+      <ul>
+        <li>Minimal interference.</li>
+        <li>Reuse Emacs commands.</li>
+        <li>Selection-first.</li>
+        <li>KEYPAD for unmodified Emacs.</li>
+        <li>Avy for jumps.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Full Keybindings (NORMAL)</h2>
+      <table>
+        <tr><th>Key</th><th>Command</th></tr>
+        <tr><td>h</td><td>meow-left</td></tr>
+        <tr><td>j</td><td>meow-next</td></tr>
+        <tr><td>k</td><td>meow-prev</td></tr>
+        <tr><td>l</td><td>meow-right</td></tr>
+        <tr><td>H</td><td>meow-left-expand</td></tr>
+        <tr><td>J</td><td>meow-next-expand</td></tr>
+        <tr><td>K</td><td>meow-prev-expand</td></tr>
+        <tr><td>L</td><td>meow-right-expand</td></tr>
+        <tr><td>m</td><td>moonwalk (exchange-point-and-mark if region active, else pop-mark)</td></tr>
+        <tr><td>i</td><td>meow-insert</td></tr>
+        <tr><td>a</td><td>meow-append</td></tr>
+        <tr><td>I</td><td>meow-open-above</td></tr>
+        <tr><td>A</td><td>meow-open-below</td></tr>
+        <tr><td>c</td><td>meow-change</td></tr>
+        <tr><td>d</td><td>meow-kill</td></tr>
+        <tr><td>y</td><td>meow-save</td></tr>
+        <tr><td>p</td><td>meow-yank</td></tr>
+        <tr><td>u</td><td>meow-undo</td></tr>
+        <tr><td>w</td><td>meow-mark-word</td></tr>
+        <tr><td>W</td><td>meow-mark-symbol</td></tr>
+        <tr><td>x</td><td>meow-line</td></tr>
+        <tr><td>;</td><td>meow-reverse</td></tr>
+        <tr><td>'</td><td>meow-cancel-selection</td></tr>
+        <tr><td>g</td><td>avy-goto-char-timer</td></tr>
+        <tr><td>G</td><td>avy-goto-line</td></tr>
+        <tr><td>f</td><td>meow-find</td></tr>
+        <tr><td>F</td><td>meow-find-expand</td></tr>
+        <tr><td>t</td><td>meow-till</td></tr>
+        <tr><td>T</td><td>meow-till-expand</td></tr>
+        <tr><td>0-9</td><td>meow-expand-0 to meow-expand-9</td></tr>
+        <tr><td>SPC</td><td>KEYPAD</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Moonwalk (m)</h2>
+      <div class="two-col">
+        <div>
+          <p>When region is active: exchange-point-and-mark.</p>
+          <p>When no region: pop-mark.</p>
+        </div>
+        <img src="images/mj.jpg" alt="moonwalk">
+      </div>
+    </section>
+
+    <section>
+      <h2>Avy</h2>
+      <img src="images/cat-walk.jpg" alt="cat" class="float-left">
+      <p><strong>g</strong> → avy-goto-char-timer</p>
+      <p><strong>G</strong> → avy-goto-line</p>
+      <p>Jump fast, then act on the selection.</p>
+    </section>
+  </main>
+  <footer>
+    <img src="images/cat-face.jpg" alt="" class="icon">
+    <p>meow-edit/meow + avy · 2026</p>
+    <img src="images/mj.jpg" alt="" class="icon">
+  </footer>
+</body>
+</html>
