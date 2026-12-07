@@ -3,15 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <title>Meow Cheatsheets</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
-    a { display: block; margin: 0.5rem 0; font-size: 1.2rem; }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Meow Cheatsheets</h1>
-  <a href="vanilla-meow.html">Vanilla Meow</a>
-  <a href="meow-part-2.html">Part 2 — hjkl + Avy + moonwalk</a>
-  <a href="meow-part-3.html">Part 3 — Remaining keys</a>
+  <header>
+    <img src="images/cat-fish.jpg" alt="cat with fish bone" class="icon">
+    <h1>Meow Cheatsheets</h1>
+    <img src="images/cat-sleep.jpg" alt="sleeping cat" class="icon">
+  </header>
+  <nav>
+    <a href="vanilla.html">Vanilla Meow</a>
+    <a href="part2.html">Part 2</a>
+    <a href="part3.html">Part 3</a>
+  </nav>
+  <main>
+    <section class="hero">
+      <img src="images/cat-walk.jpg" alt="walking cat" class="float-left">
+      <h2>Bare Meow and beyond</h2>
+      <p>Hand-drawn style guides for Meow — the lightweight selection-first modal layer for Emacs.</p>
+      <img src="images/vanilla.jpg" alt="vanilla blossom" class="float-right">
+    </section>
+    <section class="cards">
+      <a href="vanilla.html" class="card">
+        <img src="images/vanilla.jpg" alt="">
+        <h3>Vanilla Meow</h3>
+        <p>Bare framework. Only SPC is bound. You define the rest.</p>
+      </a>
+      <a href="part2.html" class="card">
+        <img src="images/mj.jpg" alt="">
+        <h3>Part 2</h3>
+        <p>hjkl, Avy, and moonwalk. Selection-first with Emacs commands.</p>
+      </a>
+      <a href="part3.html" class="card">
+        <img src="images/beacon.jpg" alt="">
+        <h3>Part 3</h3>
+        <p>The rest of the QWERTY board. Extra power for selections.</p>
+      </a>
+    </section>
+  </main>
+  <footer>
+    <img src="images/yarn.jpg" alt="yarn" class="icon">
+    <p>meow-edit/meow · 2026</p>
+    <img src="images/cat-face.jpg" alt="cat face" class="icon">
+  </footer>
 </body>
 </html>
