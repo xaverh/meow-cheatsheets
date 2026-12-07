@@ -1,0 +1,80 @@
+#+TITLE: Vanilla Meow
+#+SUBTITLE: Bare Meow — pure framework
+#+AUTHOR: meow-edit/meow
+#+DATE: 2026
+
+* Default NORMAL Mode (full)
+Only bindings:
+- SPC → meow-keypad
+- [remap kmacro-end-or-call-macro] → meow-end-or-call-kmacro
+- [remap kmacro-end-macro] → meow-end-kmacro
+
+Everything else is free.  
+Bind with ~meow-normal-define-key~.
+
+* INSERT Mode
+- ESC → meow-insert-exit
+- On exit: if point moved since entry, creates a transient selection from entry position to current point.
+- Hooks: ~meow-insert-enter-hook~ / ~meow-insert-exit-hook~
+- Enter via ~meow-insert~ / ~meow-append~ / ~meow-change~ / ~meow-open-above~ / ~meow-open-below~
+- If entered by ~meow-change~, inserted text is selected on exit.
+
+* BEACON Mode
+Auto-enabled when cursor enters secondary selection (~meow-grab~).
+
+Creates fake cursors/regions with movement commands:
+- meow-left/right → column cursors
+- meow-next/back-word/symbol → word/symbol cursors
+- meow-mark-word/symbol → same word/symbol regions
+- meow-visit/search → regexp regions
+- meow-find/till → character cursors
+- meow-line → every N lines
+- meow-join → indentation starts
+
+Apply kmacro: enter INSERT (auto-applies on exit) or F3/F4 in NORMAL.  
+Disabled when leaving secondary selection.
+
+* KEYPAD (accurate) + examples
+Entered with SPC in NORMAL or MOTION.
+
+First key:
+- x → C-x
+- h → C-h
+- c → C-c
+- m → M-
+- g → C-M-
+- Other → leader keymap (default mode-specific-map = C-c)
+
+Then:
+- m = Meta
+- g = C-M-
+- SPC = literal (no C-)
+- Fallback to unmodified if undefined
+
+Examples:
+- SPC a → C-c a
+- SPC c t t → C-c C-t C-t
+- SPC x m t → C-x M-t
+- SPC g x → C-M-x
+- SPC x SPC p → C-x p
+
+* Selection Model (brief)
+- Meow selections are transient by design.
+- Region + direction + type + expandable.
+- Commands create/expand selections.
+- Many commands operate on the current selection.
+
+* Tips
+- No default layout.
+- Only SPC bound in NORMAL.
+- Leader = C-c by default.
+- MOTION leaves keys free.
+
+* Enable
+#+begin_src emacs-lisp
+(require 'meow)
+(meow-global-mode 1)
+;; then define your keys
+#+end_src
+
+Happy bare Meow!

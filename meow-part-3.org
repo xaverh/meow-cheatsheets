@@ -1,0 +1,48 @@
+#+TITLE: Meow Part 3
+#+SUBTITLE: Remaining keys — extra power
+#+AUTHOR: meow-edit/meow + avy
+#+DATE: 2026
+
+* Remaining Keys
+| Key | Command                     | Note                  |
+|-----+-----------------------------+-----------------------|
+| b   | meow-back-word              | back by word          |
+| B   | meow-back-symbol            | back by symbol        |
+| e   | meow-end-of-thing / next-word |                       |
+| E   | meow-end-of-thing expand    |                       |
+| n   | meow-search                 | search forward        |
+| N   | meow-visit                  | visit match           |
+| o   | meow-block                  | select block          |
+| O   | meow-to-block               | expand to block       |
+| q   | meow-quit / keyboard-quit   |                       |
+| r   | meow-replace                | replace region        |
+| R   | meow-replace                | with kill             |
+| s   | meow-search / meow-swap-grab |                      |
+| S   | meow-sync-grab              | sync other side       |
+| v   | meow-visit                  | visit thing           |
+| V   | meow-grab                   | grab thing            |
+| z   | meow-pop-selection          | pop selection         |
+| Z   | meow-pop-to-mark            | pop to mark           |
+| ,   | meow-inner-of-thing         | inner content         |
+| .   | meow-bounds-of-thing        | outer bounds          |
+| [   | meow-beginning-of-thing     | go to beginning       |
+| ]   | meow-end-of-thing           | go to end             |
+| /   | meow-visit                  | visit by char         |
+| ?   | meow-search                 | search backward       |
+| -   | negative-argument           | flip direction/count  |
+| =   | meow-grab                   | grab exact            |
+| \   | meow-cancel-selection       | clear selection       |
+| `   | meow-pop-selection          | pop & close           |
+
+* How They Compose
+Most commands work on the current selection.
+- Extend with motion → grow / move selection.
+- Then act: replace, grab, visit, sync, pop…
+- Negative argument (-) flips direction or count.
+
+* With KEYPAD
+KEYPAD (SPC k …) builds complex selections.
+- Use these keys to refine, jump, expand, or act.
+- Then return to normal editing flow.
+
+Part 3 — the rest of the board.

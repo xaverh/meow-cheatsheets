@@ -1,0 +1,60 @@
+#+TITLE: Meow Part 2
+#+SUBTITLE: Modal layer + hjkl + Avy + moonwalk
+#+AUTHOR: meow-edit/meow + avy
+#+DATE: 2026
+
+* Philosophy
+- Minimal interference.
+- Reuse Emacs commands.
+- Selection-first.
+- KEYPAD for unmodified Emacs.
+- Avy for jumps.
+
+* Full Keybindings (NORMAL)
+| Key | Command                          |
+|-----+----------------------------------|
+| h   | meow-left                        |
+| j   | meow-next                        |
+| k   | meow-prev                        |
+| l   | meow-right                       |
+| H   | meow-left-expand                 |
+| J   | meow-next-expand                 |
+| K   | meow-prev-expand                 |
+| L   | meow-right-expand                |
+| m   | moonwalk (exchange-point-and-mark if region active, else pop-mark) |
+| i   | meow-insert                      |
+| a   | meow-append                      |
+| I   | meow-open-above                  |
+| A   | meow-open-below                  |
+| c   | meow-change                      |
+| d   | meow-kill                        |
+| y   | meow-save                        |
+| p   | meow-yank                        |
+| u   | meow-undo                        |
+| w   | meow-mark-word                   |
+| W   | meow-mark-symbol                 |
+| x   | meow-line                        |
+| ;   | meow-reverse                     |
+| '   | meow-cancel-selection            |
+| g   | avy-goto-char-timer              |
+| G   | avy-goto-line                    |
+| f   | meow-find                        |
+| F   | meow-find-expand                 |
+| t   | meow-till                        |
+| T   | meow-till-expand                 |
+| 0-9 | meow-expand-0 to meow-expand-9   |
+| SPC | KEYPAD                           |
+
+* Avy Integration
+- g → avy-goto-char-timer (jump to char)
+- G → avy-goto-line (jump to line)
+
+* Moonwalk (m)
+- When region is active: exchange-point-and-mark
+- When no region: pop-mark
+
+* KEYPAD & ESC Reminders
+- SPC → KEYPAD (access unmodified Emacs commands)
+- ESC → exit KEYPAD / selection
+
+Part 2 — make it yours.
