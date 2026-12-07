@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vanilla Meow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="images/vanilla.jpg" alt="vanilla" class="icon">
+    <h1>Vanilla Meow</h1>
+    <img src="images/cat-sleep.jpg" alt="sleeping cat" class="icon">
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="part2.html">Part 2</a>
+    <a href="part3.html">Part 3</a>
+  </nav>
+  <main>
+    <section>
+      <img src="images/cat-fish.jpg" alt="cat" class="float-right">
+      <h2>Bare Meow — pure framework</h2>
+      <p>Only the essentials are bound. Everything else is yours to define with <code>meow-normal-define-key</code>.</p>
+    </section>
+
+    <section>
+      <h2>Default NORMAL Mode</h2>
+      <div class="two-col">
+        <div>
+          <ul>
+            <li><strong>SPC</strong> → meow-keypad</li>
+            <li><strong>[remap kmacro-end-or-call-macro]</strong> → meow-end-or-call-kmacro</li>
+            <li><strong>[remap kmacro-end-macro]</strong> → meow-end-kmacro</li>
+          </ul>
+          <p>Everything else is free.</p>
+        </div>
+        <img src="images/yarn.jpg" alt="yarn">
+      </div>
+    </section>
+
+    <section>
+      <h2>INSERT Mode</h2>
+      <img src="images/cat-face.jpg" alt="cat face" class="float-left">
+      <ul>
+        <li><strong>ESC</strong> → meow-insert-exit</li>
+        <li>On exit: if point moved since entry, a transient selection is created from the entry position to the current point.</li>
+        <li>Hooks: <code>meow-insert-enter-hook</code> / <code>meow-insert-exit-hook</code></li>
+        <li>Enter via meow-insert / append / change / open-above / open-below</li>
+        <li>If entered by meow-change, the inserted text is selected on exit.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>BEACON Mode</h2>
+      <div class="two-col">
+        <div>
+          <p>Auto-enabled when the cursor enters a secondary selection (<code>meow-grab</code>).</p>
+          <p>Movement commands create fake cursors/regions:</p>
+          <ul>
+            <li>meow-left/right → column cursors</li>
+            <li>meow-next/back-word/symbol → word/symbol cursors</li>
+            <li>meow-mark-word/symbol → matching regions</li>
+            <li>meow-visit/search → regexp regions</li>
+            <li>meow-find/till → character cursors</li>
+            <li>meow-line → every N lines</li>
+            <li>meow-join → indentation starts</li>
+          </ul>
+          <p>Apply a kmacro by entering INSERT (auto-applies on exit) or with F3/F4 in NORMAL.</p>
+          <p>Disabled when leaving the secondary selection.</p>
+        </div>
+        <img src="images/beacon.jpg" alt="beacon">
+      </div>
+    </section>
+
+    <section>
+      <h2>KEYPAD</h2>
+      <p>Entered with SPC. First key decides the prefix:</p>
+      <ul>
+        <li>x → C-x</li>
+        <li>h → C-h</li>
+        <li>c → C-c</li>
+        <li>m → M-</li>
+        <li>g → C-M-</li>
+        <li>Other → leader keymap (default C-c)</li>
+      </ul>
+      <p>Then: m = Meta, g = C-M-, SPC = literal. Fallback to unmodified if undefined.</p>
+    </section>
+
+    <section>
+      <h2>Enable</h2>
+      <pre>(require 'meow)
+(meow-global-mode 1)
+;; then define your keys</pre>
+      <p>Happy bare Meow!</p>
+      <img src="images/cat-sleep.jpg" alt="sleeping cat" class="icon">
+    </section>
+  </main>
+  <footer>
+    <img src="images/vanilla.jpg" alt="" class="icon">
+    <p>meow-edit/meow · 2026</p>
+    <img src="images/cat-fish.jpg" alt="" class="icon">
+  </footer>
+</body>
+</html>
