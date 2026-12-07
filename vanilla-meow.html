@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vanilla Meow</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 1200px; margin: 2rem auto; padding: 0 1rem; background: #faf8f5; }
+    h1 { color: #1a5fb4; }
+    img { max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 8px; margin: 1rem 0; }
+    pre { background: #f0f0f0; padding: 1rem; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h1>Vanilla Meow</h1>
+  <p>Bare Meow — pure framework</p>
+  <img src="vanilla-meow.jpg" alt="Vanilla Meow cheat sheet">
+  <h2>Default NORMAL Mode</h2>
+  <ul>
+    <li>SPC → meow-keypad</li>
+    <li>[remap kmacro-end-or-call-macro] → meow-end-or-call-kmacro</li>
+    <li>[remap kmacro-end-macro] → meow-end-kmacro</li>
+  </ul>
+  <p>Everything else is free. Bind with <code>meow-normal-define-key</code>.</p>
+  <h2>INSERT Mode</h2>
+  <ul>
+    <li>ESC → meow-insert-exit</li>
+    <li>On exit: if point moved since entry, creates a transient selection from entry position to current point.</li>
+    <li>Hooks: meow-insert-enter-hook / meow-insert-exit-hook</li>
+  </ul>
+  <h2>BEACON Mode</h2>
+  <p>Auto-enabled when cursor enters secondary selection (meow-grab). Creates fake cursors/regions with movement commands.</p>
+  <h2>KEYPAD</h2>
+  <p>Entered with SPC. First key decides the prefix (x→C-x, c→C-c, m→M-, g→C-M-, other→leader C-c).</p>
+  <pre>(require 'meow)
+(meow-global-mode 1)
+;; then define your keys</pre>
+  <p>Happy bare Meow!</p>
+</body>
+</html>

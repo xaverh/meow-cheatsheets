@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Meow Part 2</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 1200px; margin: 2rem auto; padding: 0 1rem; background: #faf8f5; }
+    h1 { color: #1a5fb4; }
+    img { max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 8px; margin: 1rem 0; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+    th, td { border: 1px solid #ccc; padding: 0.5rem; text-align: left; }
+    th { background: #e8e8f0; }
+  </style>
+</head>
+<body>
+  <h1>Meow Part 2</h1>
+  <p>Modal layer + hjkl + Avy + moonwalk</p>
+  <img src="meow-part-2.jpg" alt="Meow Part 2 cheat sheet">
+  <h2>Philosophy</h2>
+  <ul>
+    <li>Minimal interference.</li>
+    <li>Reuse Emacs commands.</li>
+    <li>Selection-first.</li>
+    <li>KEYPAD for unmodified Emacs.</li>
+    <li>Avy for jumps.</li>
+  </ul>
+  <h2>Full Keybindings (NORMAL)</h2>
+  <table>
+    <tr><th>Key</th><th>Command</th></tr>
+    <tr><td>h</td><td>meow-left</td></tr>
+    <tr><td>j</td><td>meow-next</td></tr>
+    <tr><td>k</td><td>meow-prev</td></tr>
+    <tr><td>l</td><td>meow-right</td></tr>
+    <tr><td>H</td><td>meow-left-expand</td></tr>
+    <tr><td>J</td><td>meow-next-expand</td></tr>
+    <tr><td>K</td><td>meow-prev-expand</td></tr>
+    <tr><td>L</td><td>meow-right-expand</td></tr>
+    <tr><td>m</td><td>moonwalk (exchange-point-and-mark if region active, else pop-mark)</td></tr>
+    <tr><td>i</td><td>meow-insert</td></tr>
+    <tr><td>a</td><td>meow-append</td></tr>
+    <tr><td>I</td><td>meow-open-above</td></tr>
+    <tr><td>A</td><td>meow-open-below</td></tr>
+    <tr><td>c</td><td>meow-change</td></tr>
+    <tr><td>d</td><td>meow-kill</td></tr>
+    <tr><td>y</td><td>meow-save</td></tr>
+    <tr><td>p</td><td>meow-yank</td></tr>
+    <tr><td>u</td><td>meow-undo</td></tr>
+    <tr><td>w</td><td>meow-mark-word</td></tr>
+    <tr><td>W</td><td>meow-mark-symbol</td></tr>
+    <tr><td>x</td><td>meow-line</td></tr>
+    <tr><td>;</td><td>meow-reverse</td></tr>
+    <tr><td>'</td><td>meow-cancel-selection</td></tr>
+    <tr><td>g</td><td>avy-goto-char-timer</td></tr>
+    <tr><td>G</td><td>avy-goto-line</td></tr>
+    <tr><td>f</td><td>meow-find</td></tr>
+    <tr><td>F</td><td>meow-find-expand</td></tr>
+    <tr><td>t</td><td>meow-till</td></tr>
+    <tr><td>T</td><td>meow-till-expand</td></tr>
+    <tr><td>0-9</td><td>meow-expand-0 to meow-expand-9</td></tr>
+    <tr><td>SPC</td><td>KEYPAD</td></tr>
+  </table>
+  <h2>Moonwalk (m)</h2>
+  <p>When region is active: exchange-point-and-mark. When no region: pop-mark.</p>
+  <p>Part 2 — make it yours.</p>
+</body>
+</html>
